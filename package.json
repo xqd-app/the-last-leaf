@@ -1,1 +1,11 @@
-{"type":"module"}
+{
+  "name": "plant-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun bounty entry: One Line From a Houseplant That Has Given Up",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
